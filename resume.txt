@@ -1,0 +1,822 @@
+--- Commit Tue Nov  4 16:10:06 MST 2025 ---
+
+File: .idea/encodings.xml
+
+Inferred Description: 
+---
+#### Document Details
+
+⚠ *Do not edit this section. It is required for docs.microsoft.com ➟ GitHub issue linking.*
+
+* ID: e0f43c6e-9a25-8b17-d835-e189967b4237
+* Version Independent ID: 2526528e-7615-63bc-7447-0160f4519a0f
+* Content: [.idea Folder | Microsoft Docs](https://docs.microsoft.com/en-us/visualstudio/ide/reference/dot-idea?view=vs-2019#feedback)
+* Content Source: [docs/ide/reference/dot-idea.md](https://github.com/MicrosoftDocs/visualstudio-docs/blob/master/docs/ide/reference/dot-idea.md)
+* Product: **visual-studio-windows**
+* Technology: **vs-ide-general**
+* GitHub Login: @username_1
+* Microsoft Alias: **tglee**
+<issue_comment>username_1: @TerryGLee - I don't know if this is a common feature in Visual Studio, or whether you've got to put it somewhere else.  If so, should I just document that file location somewhere?
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
+
+---
+
+
+File: .idea/misc.xml
+
+Inferred Description: 
+---
+**Good practices:**
+The main advantage of this file is to set up your JDK and Java SDK settings. It's good practice to have a default project language level, but it doesn't have to be the same as the project language level for the Maven plugin to work. The recommended way to configure this setting is via "Maven Projects Manager" > "Java SDK".
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
+
+---
+
+
+File: .idea/vcs.xml
+
+Inferred Description: 
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+  </component>
+</project>
+
+---
+
+
+File: pom.xml
+
+Inferred Description: 
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.0.0-M4</version>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.java</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*Ignore*.java</exclude>
+                        <exclude>**/*Template.java</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.0.0-M4</version>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.java</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*Ignore*.java</exclude>
+                        <exclude>**/*Template.java</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+
+    <profiles>
+        <profile>
+            <id>dev-test</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <version>3.0.0-M4</version>
+                        <configuration>
+                            <includes>
+                                <include>**/*Test.java</include>
+                            </includes>
+                            <excludes>
+                                <exclude>**/*Ignore*.java</exclude>
+                                <exclude>**/*Template.java</exclude>
+                            </excludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.0.0-M4</version>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.java</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*Ignore*.java</exclude>
+                        <exclude>**/*Template.java</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+
+    <profiles>
+        <profile>
+            <id>dev-test</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <version>3.0.0-M4</version>
+                        <configuration>
+                            <includes>
+                                <include>**/*Test.java</include>
+                            </includes>
+                            <excludes>
+                                <exclude>**/*Ignore*.java</exclude>
+                                <exclude>**/*Template.java</exclude>
+                            </excludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
+
+    <distributionManagement>
+        <snapshotRepository>
+            <id>sonatype-nexus-snapshots</id>
+            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+        <repository>
+            <id>sonatype-nexus-staging</id>
+            <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </repository>
+    </distributionManagement>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.0.0-M4</version>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.java</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*Ignore*.java</exclude>
+                        <exclude>**/*Template.java</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+
+    <profiles>
+        <profile>
+            <id>dev-test</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <version>3.0.0-M4</version>
+                        <configuration>
+                            <includes>
+                                <include>**/*Test.java</include>
+                            </includes>
+                            <excludes>
+                                <exclude>**/*Ignore*.java</exclude>
+                                <exclude>**/*Template.java</exclude>
+                            </excludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
+
+    <distributionManagement>
+        <snapshotRepository>
+            <id>sonatype-nexus-snapshots</id>
+            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+        <repository>
+            <id>sonatype-nexus-staging</id>
+            <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <repositories>
+        <repository>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+            <releases>
+                <updatePolicy>never</updatePolicy>
+            </releases>
+            <id>central</id>
+            <name>Central Repository</name>
+            <url>https://repo1.maven.org/maven2/</url>
+        </repository>
+    </repositories>
+</project>
+
+
+File path: pom.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-all</artifactId>
+            <version>1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.0.0-M4</version>
+                <configuration>
+                    <includes/
+           
+           
+           
+            if (OS_log.isInfoEnabled: true,
+            //Enabled
+            //NotEnabled
+            Enabled
+            //Disabled
+            //Not Enabled
+            //Enabled
+            //Enabled
+            //Enabled
+            <add key="android.enable" value="true"/>
+            
+<!--<add key="android.library" value="true"/>-->
+<add key="android.compile" value="false"/>
+<add key="android.enable" value="true"/>
+<!--<add key="android.library" value="true"/>-->
+<add key="android.compile" value="false"/>
+<add key="android.enable" value="true"/>
+<!--<add key="android.library" value="true"/>-->
+<add key="android.compile" value="false"/>
+<add key="android.enable" value="true"/>
+<!--<add key="android.library" value="true"/>-->
+<add key="android.compile" value="false"/>
+<add key="android.enable" value="true"/>
+        </configuration>
+    </profile>
+
+    <!--Build a release APK -->
+    <profile>
+        <id>release</id>
+        <build>
+            <finalName>${project.artifactId}-${project.version} </finalName>
+            <finalCheck />
+            <plugins>
+                <plugin>
+                    <groupId>com.jayway.maven.plugins</groupId>
+                    <artifactId>android-maven-plugin</artifactId>
+                    <version>3.6.1</version>
+                    <configuration>
+                        <!--Set these to the path of your android sdk-->
+                        <!--For instance, if you have android-sdk-linux 20 with avd's installed in: $HOME/android-sdk-linux\tools; $HOME/android-sdk-linux\platform-tools -->
+                        <!--<param>-Pandroid.package</param>-->
+                            <!--path to the generated APKApk file for this module will be placed-->
+                        </--><!--end param-->
+
+                        <!--Optional -D androip for device or you use adblock
+        <param>true</param>
+
+        if you can run without building an AVD, but using the Android SDK tools. -->
+
+                        <!--optional> Set the path to the file containing adb.key from your android sdk-sdk (as follows android.keystore properties to access the
+                    </param-->
+                        -->
+                        -->
+                        <param>-Pandroid.release</param>
+                            ${project.target/my.base/src/private/keys/release.jwealtho_release.properties
+                        </param>release
+                        </param>
+                        </param>
+                        </param>
+<!-- The apk = true if the package to install will be
+                without AVD but using Android SDK -->
+                        <param>false</param>-Pandroid.avd</param-->
+                            false>true</param>
+
+        with an db is used without avd, but using the SDK
+
+                path to the file containing adb .key from your android-sdk (if installed) as in $HOME/android-sdk-sdk-linux\tools; $HOME/android-sdk-linux\platform-
+                    </param>
+                        -Pandroid.test.debuggable
+
+                        -Pandroid.enable
+                        <property name="version" value="${project.version}" />
+                        <!-- optional > if you use aapt to compile for device,
+                            you may want to specify the target device and api level here -->
+                        -Pandroid.abi=armeabi
+                        -Pandroid.jar.use.1=true
+                        -Pandroid.library
+                        <property name="version" value="${project.version}" />
+                        -Pandroid.package
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+    <!--Build a debug APK -->
+    <profile>
+        <id>debug</id>
+        <build>
+            <finalName>${project.artifactId}-${project.version} </finalName>
+            <finalCheck />
+            <plugins>
+                <plugin>
+                    <groupId>com.jayway.maven.plugins</groupId>
+                    <artifactId>android-maven-plugin</artifactId>
+                    <version>3.6.1</version>
+                    <configuration>
+                        <!--Set these to the path of your android sdk-->
+                        <!--For instance, if you have android-sdk-linux 20 with avd's installed in: $HOME/android-sdk-linux\tools; $HOME/android-sdk-linux\platform- -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>
+                            ${project.basedir}/bin/android_debug.sh
+
+                        </param>
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Dro</param>
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.package</param>
+                        <!-- path to the Apk file for this module will be
+                            placed -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.debuggable -Dro</param>
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.enable -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.abi=armeabi -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.jar.use.1=true -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.library -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.package -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the file containing adb.key from your
+                android-sdk\tools directory</param>-->
+                        <param>-Pandroid.debuggable -Dro</param>
+
+                        <!-- or for aapt, set this parameter to false -->
+
+                        <!--Optional -Dro for device
+        build but without an AVD, using the SDK tools. This is not needed if you use aapt instead of adb.
+
+        Use this flag only when building with adb and skip using ADT to deploy-->
+                        <!-- optional> the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
+
+---
+
+
+File: src/main/java/org/example/Main.java
+
+Inferred Description: 
+package org.example;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
+        // to see how IntelliJ IDEA suggests fixing it.
+        System.out.printf("Hello and welcome!");
+
+        for (int i = 1; i <= 5; i++) {
+            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
+            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
+            System.out.println("i = " + i);
+        }
+    }
+}
+
+---
+
