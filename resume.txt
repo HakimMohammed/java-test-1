@@ -1,0 +1,181 @@
+--- Commit Tue Nov  4 16:04:41 MST 2025 ---
+
+File: .idea/encodings.xml
+
+Inferred Description: 
+---
+
+# File encoding
+
+**Project settings > Project Defaults > Text files > Use default file encoding for:**
+```xml
+.java // Java source code
+.properties // Properties, i18n properties file
+.xml // XML documents (e.g. XSLT) and DTDs
+.xsl // XSL transformations
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
+
+---
+
+
+File: .idea/misc.xml
+
+Inferred Description: 
+```
+</details>
+<!-- tooltip end -->
+
+## <a name="missing-method-body"></a>Missing method body
+
+**Include the return value of the function call in the function declaration.**  
+This inspection reports functions with missing bodies and methods.
+
+### Options
+* **Method name pattern**: The fully qualified class name to be matched for function names. Default: `.*`
+  If the option is not specified, then no filtering by method name will take place.
+
+<br>
+
+**Specify a default return value.**  
+This setting lets you specify what should be returned if the body of the function is missing (default or custom).
+
+### Custom Return Value
+You can use either `return` statement or `null` to specify a default return value.
+If `return` statement is used, the inspection will not highlight the corresponding return type.
+Use this option only when you're sure that the function returns something.
+The inspection marks also an empty body in Kotlin as missing.
+
+
+```kotlin
+// WRONG: No body provided
+fun foo() { }
+// RIGHT: Default null value is returned
+fun foo(): String? = null
+```
+<br>
+
+
+**Specify a default parameter type.**  
+This setting lets you specify what should be used for the return type of functions with missing bodies. If this option is enabled, the inspection will not highlight the corresponding return type if the function signature contains a missing parameter.
+By enabling it also custom types specified in function parameters are marked as unused and unresolved references:
+
+```kotlin
+fun test(x: String) { } // UNUSED_PARAMETER warning here
+// or
+fun test(x: MyCustomClass, y: Int = 0) {} // Unresolved reference warning here
+// or
+fun test(param1: String): String? {} // Custom types should be added explicitly
+```
+<br>
+
+
+**Specify a default return value.**  
+This setting lets you specify what should be returned if the body of the function is missing (default or custom).
+
+### Custom Return Value
+You can use either `return` statement or `null` to specify a default return value.
+If `return` statement is used, the inspection will not highlight the corresponding return type.
+Use this option only when you're sure that the function returns something.
+
+
+```kotlin
+// WRONG: No body provided
+fun foo() { }
+// RIGHT: Default null value is returned
+fun foo(): String? = null
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
+
+---
+
+
+File: .idea/vcs.xml
+
+Inferred Description: 
+File path: .idea/vcs.xml
+Content:
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="/home/username/test" vcs="Git" />
+  </component>
+</project>
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+  </component>
+</project>
+
+---
+
+
+File: pom.xml
+
+Inferred Description: 
+File path: src/main/java/com/example/my/package-info.java
+Content: package com.example.my; // replace with your actual package name
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>java-exam</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
+
+---
+
+
+File: src/main/java/org/example/Main.java
+
+Inferred Description: 
+package org.example;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
+        // to see how IntelliJ IDEA suggests fixing it.
+        System.out.printf("Hello and welcome!");
+
+        for (int i = 1; i <= 5; i++) {
+            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
+            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
+            System.out.println("i = " + i);
+        }
+    }
+}
+
+---
+
